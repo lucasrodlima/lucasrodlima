@@ -2,6 +2,8 @@
 
 - 🎓 Computer Science student focusing on backend engineering
 - 🛠️ Currently building APIs in **Go (Golang)** and **SQL**
+- 📚 Learning & strengthening CS fundamentals via **[Boot.dev](https://boot.dev/)**
+- 💼 Working as an IT Assistant & fluent in English (C2)
 
 ### 🛠️ Languages & Tools:
 <p align="left">
@@ -18,7 +20,7 @@
   <a href="https://linkedin.com/in/lucasrodlima" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:lucasrodlima27@outlook.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook" />
+  <a href="mailto:lucasrodlima.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
