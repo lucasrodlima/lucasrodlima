@@ -13,4 +13,4 @@ Computer Science undergraduate (4th semester) with a background in IT operations
 
 #### 📫 Contact
 - **Email:** lucasrodlima.dev@gmail.com
-- **LinkedIn:** [linkedin.com/in/YOUR_HANDLE](https://linkedin.com/in/YOUR_HANDLE)
+- **LinkedIn:** [linkedin.com/in/lucasrodlima](https://www.linkedin.com/in/lucasrodlima/)
