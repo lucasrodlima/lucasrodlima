@@ -9,7 +9,7 @@ Computer Science undergraduate (4th semester) with a background in IT operations
 - **Testing & DevOps:** Vitest (Unit & Integration), Docker, Docker Compose, Git, Linux
 
 #### 🚀 Featured Work in Progress
-- **[logitrack-api](https://github.com/YOUR_USERNAME/logitrack-api)** — Logistics, dock management, and shipment tracking REST API built with TypeScript, Fastify, Prisma, PostgreSQL, Zod, and Vitest using Clean Architecture and decoupled domain entities. *(Frontend in React/TypeScript coming next)*
+- **[logitrack-api](https://github.com/lucasrodlima/logitrack-api)** — Logistics, dock management, and shipment tracking REST API built with TypeScript, Fastify, Prisma, PostgreSQL, Zod, and Vitest using Clean Architecture and decoupled domain entities. *(Frontend in React/TypeScript coming next)*
 
 #### 📫 Contact
 - **Email:** lucasrodlima.dev@gmail.com
